@@ -1,0 +1,12 @@
+*.xlsx
+*.csv
+query_output.txt
+*_output.txt
+*.bak
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+.env
+.env.*

@@ -1,0 +1,15 @@
+{
+  "name": "szu-cli-ext",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-platform query and grade extension patch pack for szu-cli (exam schedule, percentage grade details, formula-driven Excel export, GPA/rank overview, in-progress credit tracking).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "patch": "node patch.mjs",
+    "unpatch": "node unpatch.mjs"
+  }
+}
